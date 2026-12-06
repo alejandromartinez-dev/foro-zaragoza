@@ -1,0 +1,15 @@
+{
+  "name": "foro-zaragoza",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Foro Zaragoza - demo para cliente",
+  "scripts": {
+    "sync": "cap sync android",
+    "apk": "cap sync android && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.1.0",
+    "@capacitor/cli": "^8.6.3",
+    "@capacitor/core": "^9.1.0"
+  }
+}
