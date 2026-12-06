@@ -1,0 +1,16 @@
+{
+  "appId": "com.dondedal.forozaragoza",
+  "appName": "Foro Zaragoza",
+  "webDir": "www",
+  "backgroundColor": "#f2f5fa",
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "SystemBars": {
+      "style": "LIGHT",
+      "insetsHandling": "css",
+      "initialViewportFitValueHint": "cover"
+    }
+  }
+}
